@@ -1,0 +1,28 @@
+---
+Language:        Cpp
+BasedOnStyle:    LLVM
+
+# Отступы
+UseTab:          ForIndentation        # используем табы
+TabWidth:        4                     # считаем что таб = 4 пробела
+IndentWidth:     4
+ContinuationIndentWidth: 4
+
+# Скобки
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction:      true   # открывающая скобка функции на новой строке
+  AfterClass:         false
+  AfterControlStatement: false
+  AfterNamespace:     false
+  AfterEnum:          false
+  SplitEmptyFunction: false
+
+# Однострочные конструкции запрещаем
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: None
+AllowShortBlocksOnASingleLine: false
+...
+
